@@ -1,7 +1,7 @@
 
 import mongosee, { model } from "mongoose";
 
-const connectString = process.env.urlDB || `mongodb://localhost:27017/shopDEV`; 
+const connectString = `mongodb://${process.env.DEV_DB_HOST}:${process.env.DEV_DB_PORT}/${process.env.DEV_DB_NAME}`; 
 
 class Database {
      static instance: Database; 
